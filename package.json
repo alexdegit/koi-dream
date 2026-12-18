@@ -1,0 +1,24 @@
+{
+  "name": "koi-dream",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A pixel-painted koi pond in WebGL: two giant koi circle a girl with a lantern.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alexdegit/koi-dream.git"
+  },
+  "scripts": {
+    "start": "node serve.mjs",
+    "dev": "node build.mjs --watch",
+    "build": "node build.mjs"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.186.1"
+  }
+}
